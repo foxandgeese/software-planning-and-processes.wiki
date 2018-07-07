@@ -1,5 +1,3 @@
-# Five Whys Analysis Template
-
 ###### Incident date: 
 ###### Incident summary:
 &nbsp;
