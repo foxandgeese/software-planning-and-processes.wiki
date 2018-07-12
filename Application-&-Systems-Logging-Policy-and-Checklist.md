@@ -57,8 +57,8 @@ The degree of confidence in the event information has to be considered when incl
 Applications commonly write event log data to the file system or a database (SQL or NoSQL). Applications installed on desktops and on mobile devices may use local storage and local databases, as well as sending data to remote storage. Your selected framework may limit the available choices. All types of applications may send event data to remote systems (instead of or as well as more local storage). This could be a centralized log collection and management system (e.g. SIEM or SEM) or another application elsewhere. Consider whether the application can simply send its event stream, unbuffered, to stdout, for management by the execution environment.
 
 * When using the file system, it is preferable to use a separate partition than those used by the operating system, other application files and user generated content
-** For file-based logs, apply strict permissions concerning which users can access the directories, and the permissions of files within the directories
-** In web applications, the logs should not be exposed in web-accessible locations, and if done so, should have restricted access and be configured with a plain text MIME type (not HTML)
+  * For file-based logs, apply strict permissions concerning which users can access the directories, and the permissions of files within the directories
+  * In web applications, the logs should not be exposed in web-accessible locations, and if done so, should have restricted access and be configured with a plain text MIME type (not HTML)
 * When using a database, it is preferable to utilize a separate database account that is only used for writing log data and which has very restrictive database , table, function and command permissions
 * Use standard formats over secure protocols to record and send event data, or log files, to other systems e.g. Common Log File System (CLFS) or Common Event Format (CEF) over syslog; standard formats facilitate integration with centralised logging services
 
@@ -205,7 +205,6 @@ Logging functionality and systems must be included in code review, application t
 * Verify access controls on the event log data
 * If log data is utilized in any action against users (e.g. blocking access, account lock-out), ensure this cannot be used to cause denial of service (DoS) of other users
 
-
 ## Deployment and operation
 
 ### Release
@@ -252,33 +251,30 @@ Log data, temporary debug logs, and backups/copies/extractions, must not be dest
 
 # New Application or System Logging Checklist
 
-For any new system or application proposed, brief answers must be provided for each of the following:
+For any new system or application proposed, brief answers must be provided for each of the following. In some cases, you can use other existing templates and checklists.
 
 #### Planning
 - [ ] What are the logging requirements for this system?
-- [ ] What high-level activities will be monitored?
-- [ ] Identify Potential Log Sources
-- [ ] Document Log Source Characteristics 
-- [ ] Identify and Map System-Level Event Messages to High-Level Events 
-- [ ] Prioritize Log Sources 
-- [ ] Determine Who to Notify When Security Events 
-- [ ] Determine What Should Be Done in Response to Security Events
-- [ ] Document Logging Requirements 
+- [ ] What high-level activities will be monitored? (e.g., login failure)
+- [ ] What are the log sources?
+- [ ] What are the characteristics of the log sources? 
+- [ ] What are the key high level events (e.g., login failure) and their system level mappings (e.g., timestamp in syslog)?
+- [ ] Have you prioritized log sources?
+- [ ] What is the incident prioritization process and escalation plan?
+- [ ] What is the process in case of a security incident?
 
 #### Preparing
-- [ ] Identify the Tools & Resources to be Used for Log Management 
-- [ ] Establish Central Repository for Log 
-- [ ] Transport Logs to the Centralized Repository 
-- [ ] Prepare Log Data for Processing
+- [ ] What tools will be used for logging?
+- [ ] Where will logs be centralized?
+- [ ] How will logs be transported to storage?
+- [ ] What additional preparation to the data needs to occur?
 
 #### Performing
-- [ ] Collect and Analyze Activity Data 
-- [ ] Establish a Baseline
-- [ ] Configure Automated Alerts
-- [ ] Respond to Alerts
-- [ ] Validate Events 
-- [ ] Respond to Incidents 
+- [ ] Have you successfully collected and analyzed at least 2 weeks worth of data in staging with simulated users?
+- [ ] Have you established baseline indicators in AWS CloudWatch?
+- [ ] What alerts will be established?
+- [ ] Have you created an incident response plan?
+- [ ] How will events be validated?
+- [ ] Have you created an escalation plan?
 - [ ] Collect and Analyze Incident Data 
-- [ ] Report on Results 
-- [ ] Perform Periodic Program Reviews
-- [ ] Make Updates Where Necessary 
+- [ ] Have you created a post-mortem process?
