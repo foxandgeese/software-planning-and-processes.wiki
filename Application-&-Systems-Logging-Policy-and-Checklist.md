@@ -255,31 +255,30 @@ Log data, temporary debug logs, and backups/copies/extractions, must not be dest
 For any new system or application proposed, brief answers must be provided for each of the following:
 
 #### Planning
+- [ ] What are the logging requirements for this system?
+- [ ] What high-level activities will be monitored?
+- [ ] Identify Potential Log Sources
+- [ ] Document Log Source Characteristics 
+- [ ] Identify and Map System-Level Event Messages to High-Level Events 
+- [ ] Prioritize Log Sources 
+- [ ] Determine Who to Notify When Security Events 
+- [ ] Determine What Should Be Done in Response to Security Events
+- [ ] Document Logging Requirements 
 
- -[ ] What are the logging requirements for this system?
+#### Preparing
+- [ ] Identify the Tools & Resources to be Used for Log Management 
+- [ ] Establish Central Repository for Log 
+- [ ] Transport Logs to the Centralized Repository 
+- [ ] Prepare Log Data for Processing
 
- -[ ] What high-level activities will be monitored?
-
-3.3 Identify Potential Log Sources ....................................................................................................................18
-3.4 Document Log Source Characteristics .......................................................................................................19
-3.5 Identify and Map System-Level Event Messages to High-Level Events ....................................................21
-3.6 Prioritize Log Sources .................................................................................................................................21
-3.7 Determine Who to Notify When Security Events Occur..............................................................................22
-3.8 Determine What Should Be Done in Response to Security Events ...........................................................23
-3.9 Document Logging Requirements ..............................................................................................................23
-4 Preparing for Effective Log Monitoring.........................................................................................................25
-4.1 Identify the Tools & Resources to be Used for Log Management ..............................................................25
-4.2 Establish Central Repository for Log Data..................................................................................................25
-4.3 Transport Logs to the Centralized Repository ............................................................................................27
-4.4 Prepare Log Data for Processing................................................................................................................27
-5 Performing Effective Log Monitoring ............................................................................................................29
-5.1 Collect and Analyze Activity Data ...............................................................................................................30
-5.2 Establish a Baseline....................................................................................................................................30
-5.3 Configure Automated Alerts........................................................................................................................31
-5.4 Respond to Alerts........................................................................................................................................32
-5.5 Validate Events ...........................................................................................................................................32
-5.6 Respond to Incidents ..................................................................................................................................33
-5.7 Collect and Analyze Incident Data ..............................................................................................................33
-5.8 Report on Results .......................................................................................................................................33
-5.9 Perform Periodic Program Reviews............................................................................................................34
-5.10 Make Updates Where Necessary ...............................................................................................................34
+#### Performing
+- [ ] Collect and Analyze Activity Data 
+- [ ] Establish a Baseline
+- [ ] Configure Automated Alerts
+- [ ] Respond to Alerts
+- [ ] Validate Events 
+- [ ] Respond to Incidents 
+- [ ] Collect and Analyze Incident Data 
+- [ ] Report on Results 
+- [ ] Perform Periodic Program Reviews
+- [ ] Make Updates Where Necessary 
